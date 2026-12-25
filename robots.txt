@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ten-mien-cua-khach.vn/sitemap.xml
+Sitemap: https://vuonnhakhoai.vercel.app/sitemap.xml
